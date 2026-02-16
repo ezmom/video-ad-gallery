@@ -1,0 +1,71 @@
+{
+  "runId": "2026-02-16-kM4836",
+  "runDir": "/Users/kovuiburaun/Desktop/パクの戦略室/DPro MCP研究/video-pipeline/output/2026-02-16-kM4836",
+  "title": "乾燥肌に最適なモイストクリーム！",
+  "status": "complete",
+  "ttsResults": [
+    {
+      "sceneId": "scene_01",
+      "audioPath": "/Users/kovuiburaun/Desktop/パクの戦略室/DPro MCP研究/video-pipeline/output/2026-02-16-kM4836/audio/scene_01.mp3",
+      "durationSeconds": 3.556313,
+      "durationFrames": 107
+    },
+    {
+      "sceneId": "scene_02",
+      "audioPath": "/Users/kovuiburaun/Desktop/パクの戦略室/DPro MCP研究/video-pipeline/output/2026-02-16-kM4836/audio/scene_02.mp3",
+      "durationSeconds": 4.862438,
+      "durationFrames": 146
+    },
+    {
+      "sceneId": "scene_03",
+      "audioPath": "/Users/kovuiburaun/Desktop/パクの戦略室/DPro MCP研究/video-pipeline/output/2026-02-16-kM4836/audio/scene_03.mp3",
+      "durationSeconds": 3.739125,
+      "durationFrames": 113
+    },
+    {
+      "sceneId": "scene_04",
+      "audioPath": "/Users/kovuiburaun/Desktop/パクの戦略室/DPro MCP研究/video-pipeline/output/2026-02-16-kM4836/audio/scene_04.mp3",
+      "durationSeconds": 4.627313,
+      "durationFrames": 139
+    }
+  ],
+  "imageResults": [
+    {
+      "sceneId": "scene_01",
+      "imagePath": "/Users/kovuiburaun/Desktop/パクの戦略室/DPro MCP研究/video-pipeline/output/2026-02-16-kM4836/images/scene_01.png"
+    },
+    {
+      "sceneId": "scene_02",
+      "imagePath": "/Users/kovuiburaun/Desktop/パクの戦略室/DPro MCP研究/video-pipeline/output/2026-02-16-kM4836/images/scene_02.png"
+    },
+    {
+      "sceneId": "scene_03",
+      "imagePath": "/Users/kovuiburaun/Desktop/パクの戦略室/DPro MCP研究/video-pipeline/output/2026-02-16-kM4836/images/scene_03.png"
+    },
+    {
+      "sceneId": "scene_04",
+      "imagePath": "/Users/kovuiburaun/Desktop/パクの戦略室/DPro MCP研究/video-pipeline/output/2026-02-16-kM4836/images/scene_04.png"
+    }
+  ],
+  "videoResults": [
+    {
+      "sceneId": "scene_01",
+      "videoPath": ""
+    },
+    {
+      "sceneId": "scene_02",
+      "videoPath": ""
+    },
+    {
+      "sceneId": "scene_03",
+      "videoPath": ""
+    },
+    {
+      "sceneId": "scene_04",
+      "videoPath": ""
+    }
+  ],
+  "outputPath": "/Users/kovuiburaun/Desktop/パクの戦略室/DPro MCP研究/video-pipeline/output/2026-02-16-kM4836/final_output.mp4",
+  "startedAt": "2026-02-16T06:15:13.191Z",
+  "completedAt": "2026-02-16T06:16:22.642Z"
+}

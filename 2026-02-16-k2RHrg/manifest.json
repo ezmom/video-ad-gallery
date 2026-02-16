@@ -1,0 +1,71 @@
+{
+  "runId": "2026-02-16-k2RHrg",
+  "runDir": "/Users/kovuiburaun/Desktop/パクの戦略室/DPro MCP研究/video-pipeline/output/2026-02-16-k2RHrg",
+  "title": "スキンケア革命 広告動画",
+  "status": "complete",
+  "ttsResults": [
+    {
+      "sceneId": "scene_01",
+      "audioPath": "/Users/kovuiburaun/Desktop/パクの戦略室/DPro MCP研究/video-pipeline/output/2026-02-16-k2RHrg/audio/scene_01.mp3",
+      "durationSeconds": 3.97425,
+      "durationFrames": 120
+    },
+    {
+      "sceneId": "scene_02",
+      "audioPath": "/Users/kovuiburaun/Desktop/パクの戦略室/DPro MCP研究/video-pipeline/output/2026-02-16-k2RHrg/audio/scene_02.mp3",
+      "durationSeconds": 5.332625,
+      "durationFrames": 160
+    },
+    {
+      "sceneId": "scene_03",
+      "audioPath": "/Users/kovuiburaun/Desktop/パクの戦略室/DPro MCP研究/video-pipeline/output/2026-02-16-k2RHrg/audio/scene_03.mp3",
+      "durationSeconds": 4.392188,
+      "durationFrames": 132
+    },
+    {
+      "sceneId": "scene_04",
+      "audioPath": "/Users/kovuiburaun/Desktop/パクの戦略室/DPro MCP研究/video-pipeline/output/2026-02-16-k2RHrg/audio/scene_04.mp3",
+      "durationSeconds": 6.011813,
+      "durationFrames": 181
+    }
+  ],
+  "imageResults": [
+    {
+      "sceneId": "scene_01",
+      "imagePath": "/Users/kovuiburaun/Desktop/パクの戦略室/DPro MCP研究/video-pipeline/output/2026-02-16-k2RHrg/images/scene_01.png"
+    },
+    {
+      "sceneId": "scene_02",
+      "imagePath": "/Users/kovuiburaun/Desktop/パクの戦略室/DPro MCP研究/video-pipeline/output/2026-02-16-k2RHrg/images/scene_02.png"
+    },
+    {
+      "sceneId": "scene_03",
+      "imagePath": "/Users/kovuiburaun/Desktop/パクの戦略室/DPro MCP研究/video-pipeline/output/2026-02-16-k2RHrg/images/scene_03.png"
+    },
+    {
+      "sceneId": "scene_04",
+      "imagePath": "/Users/kovuiburaun/Desktop/パクの戦略室/DPro MCP研究/video-pipeline/output/2026-02-16-k2RHrg/images/scene_04.png"
+    }
+  ],
+  "videoResults": [
+    {
+      "sceneId": "scene_01",
+      "videoPath": ""
+    },
+    {
+      "sceneId": "scene_02",
+      "videoPath": ""
+    },
+    {
+      "sceneId": "scene_03",
+      "videoPath": ""
+    },
+    {
+      "sceneId": "scene_04",
+      "videoPath": ""
+    }
+  ],
+  "outputPath": "/Users/kovuiburaun/Desktop/パクの戦略室/DPro MCP研究/video-pipeline/output/2026-02-16-k2RHrg/final_output.mp4",
+  "startedAt": "2026-02-16T03:35:25.585Z",
+  "completedAt": "2026-02-16T03:36:39.519Z"
+}

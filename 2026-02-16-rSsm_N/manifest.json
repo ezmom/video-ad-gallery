@@ -1,0 +1,71 @@
+{
+  "runId": "2026-02-16-rSsm_N",
+  "runDir": "/Users/kovuiburaun/Desktop/パクの戦略室/DPro MCP研究/video-pipeline/output/2026-02-16-rSsm_N",
+  "title": "動画広告分析Pro プロモーション動画",
+  "status": "complete",
+  "ttsResults": [
+    {
+      "sceneId": "scene_01",
+      "audioPath": "/Users/kovuiburaun/Desktop/パクの戦略室/DPro MCP研究/video-pipeline/output/2026-02-16-rSsm_N/audio/scene_01.mp3",
+      "durationSeconds": 4.392188,
+      "durationFrames": 132
+    },
+    {
+      "sceneId": "scene_02",
+      "audioPath": "/Users/kovuiburaun/Desktop/パクの戦略室/DPro MCP研究/video-pipeline/output/2026-02-16-rSsm_N/audio/scene_02.mp3",
+      "durationSeconds": 7.030563,
+      "durationFrames": 211
+    },
+    {
+      "sceneId": "scene_03",
+      "audioPath": "/Users/kovuiburaun/Desktop/パクの戦略室/DPro MCP研究/video-pipeline/output/2026-02-16-rSsm_N/audio/scene_03.mp3",
+      "durationSeconds": 4.496688,
+      "durationFrames": 135
+    },
+    {
+      "sceneId": "scene_04",
+      "audioPath": "/Users/kovuiburaun/Desktop/パクの戦略室/DPro MCP研究/video-pipeline/output/2026-02-16-rSsm_N/audio/scene_04.mp3",
+      "durationSeconds": 4.209375,
+      "durationFrames": 127
+    }
+  ],
+  "imageResults": [
+    {
+      "sceneId": "scene_01",
+      "imagePath": "/Users/kovuiburaun/Desktop/パクの戦略室/DPro MCP研究/video-pipeline/output/2026-02-16-rSsm_N/images/scene_01.png"
+    },
+    {
+      "sceneId": "scene_02",
+      "imagePath": "/Users/kovuiburaun/Desktop/パクの戦略室/DPro MCP研究/video-pipeline/output/2026-02-16-rSsm_N/images/scene_02.png"
+    },
+    {
+      "sceneId": "scene_03",
+      "imagePath": "/Users/kovuiburaun/Desktop/パクの戦略室/DPro MCP研究/video-pipeline/output/2026-02-16-rSsm_N/images/scene_03.png"
+    },
+    {
+      "sceneId": "scene_04",
+      "imagePath": "/Users/kovuiburaun/Desktop/パクの戦略室/DPro MCP研究/video-pipeline/output/2026-02-16-rSsm_N/images/scene_04.png"
+    }
+  ],
+  "videoResults": [
+    {
+      "sceneId": "scene_01",
+      "videoPath": "/Users/kovuiburaun/Desktop/パクの戦略室/DPro MCP研究/video-pipeline/output/2026-02-16-rSsm_N/videos/scene_01.mp4"
+    },
+    {
+      "sceneId": "scene_02",
+      "videoPath": "/Users/kovuiburaun/Desktop/パクの戦略室/DPro MCP研究/video-pipeline/output/2026-02-16-rSsm_N/videos/scene_02.mp4"
+    },
+    {
+      "sceneId": "scene_03",
+      "videoPath": "/Users/kovuiburaun/Desktop/パクの戦略室/DPro MCP研究/video-pipeline/output/2026-02-16-rSsm_N/videos/scene_03.mp4"
+    },
+    {
+      "sceneId": "scene_04",
+      "videoPath": "/Users/kovuiburaun/Desktop/パクの戦略室/DPro MCP研究/video-pipeline/output/2026-02-16-rSsm_N/videos/scene_04.mp4"
+    }
+  ],
+  "outputPath": "/Users/kovuiburaun/Desktop/パクの戦略室/DPro MCP研究/video-pipeline/output/2026-02-16-rSsm_N/final_output.mp4",
+  "startedAt": "2026-02-16T10:34:41.215Z",
+  "completedAt": "2026-02-16T10:47:21.920Z"
+}
